@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ebd1e4, #f9e2d5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+.flashcard-container {
+    width: 900px;
+    max-width: 95%;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    padding: 40px;
+    position: relative;
+}
+.topic-header {
+    font-size: 1.2rem;
+    color: #8a3b83;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+.left-col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.right-col {
+    display: flex;
+    align-items: flex-start;
+    padding-top: 15px;
+}
+.word-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    padding: 10px;
+    border-radius: 15px;
+}
+.word-group:hover {
+    transform: scale(1.02);
+    background: rgba(255,255,255,0.4);
+}
+.main-word {
+    font-size: 3.5rem;
+    color: #e25319;
+    font-weight: 800;
+    line-height: 1.1;
+}
+.speaker-icon {
+    font-size: 2.5rem;
+    opacity: 0.8;
+    color: #e25319;
+}
+.meaning-text {
+    font-size: 2rem;
+    color: #e25319;
+    font-weight: 700;
+    line-height: 1.4;
+}
+.vocab-image {
+    margin-top: 30px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    object-fit: cover;
+    aspect-ratio: 4 / 3;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    border-top: 1px solid rgba(138, 59, 131, 0.2);
+    padding-top: 20px;
+}
+.btn {
+    background-color: #8a3b83;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn:hover:not(:disabled) {
+    background-color: #6a2a65;
+}
+.btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+.counter {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #8a3b83;
+}

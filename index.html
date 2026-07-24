@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ôn tập Từ vựng Tiếng Anh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="flashcard-container">
+        <div class="topic-header" id="topicText">LOCAL PLACES & FACILITIES</div>
+        
+        <div class="content-grid">
+            <div class="left-col">
+                <div class="word-group" onclick="playAudio()" title="Nhấn để nghe phát âm Anh - Anh (hoặc bấm phím Space)">
+                    <div class="main-word" id="wordText">Community</div>
+                    <div class="speaker-icon">🔊</div>
+                </div>
+                <img id="wordImage" class="vocab-image" src="" alt="Vocabulary Image">
+            </div>
+            
+            <div class="right-col">
+                <div class="meaning-text" id="meaningText">(n): Cộng đồng, khu dân cư</div>
+            </div>
+        </div>
+
+        <div class="navigation">
+            <button class="btn" id="prevBtn" onclick="prevCard()">&#8592; Trước</button>
+            <div class="counter" id="counterText">1 / 1</div>
+            <button class="btn" id="nextBtn" onclick="nextCard()">Sau &#8594;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
